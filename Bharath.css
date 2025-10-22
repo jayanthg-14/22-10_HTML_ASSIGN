@@ -1,0 +1,268 @@
+body{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+#page{
+    /* border: 1px solid blue; */
+    display: grid;
+    height: 100vh;
+    width: auto;
+    box-sizing: border-box;
+    grid-template-columns: 25% auto;
+
+    grid-template-rows: 30% auto;
+}
+
+#pageHeader{
+    height: auto;
+    position: sticky;
+    top: 0px;
+
+    left: 0px;
+    /* border: 1px solid black; */
+    grid-row: 1/2;
+    grid-column: 1/3;
+    background-color: white;
+}
+
+
+
+#pageHeader>#headerTitleSection{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 20px ;
+}
+
+#headerTitleSection> #left, #headerTitleSection> #right{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+
+#headerTitleSection> #left > #location{
+    font-size: 20px;
+}
+
+#left> #menuBtn, #left> #searchBtn{
+    border: none;
+    background-color: transparent;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    /* border: 1px solid black */
+}
+
+#headerTitleSection> #right> button{
+    border: 1px solid grey;
+    border-radius: 10px;
+    height: 30px;
+    width: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px 15px 20px 15px;
+    font-size: 16px;
+    background: transparent;
+    cursor: pointer;
+}
+
+#headerTitleSection> #right> button:hover{
+    box-shadow: 0 0 5px 2px rgba(0, 0, 0, 0.123);
+
+}
+
+#headerTitleSection> #center{
+    
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+
+}
+
+
+
+
+#headerNavSection {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0px 50px 0px 50px;
+}
+
+#headerNavSection> button{
+    border: none;
+    background-color: transparent;
+    font-size: 18px;
+    cursor: pointer;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+#headerNavSection> button:hover{
+    background-color: rgba(137, 43, 226, 0.05);
+}
+
+#headerNavSubSection {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 5px 50px 5px 150px;
+
+
+}
+
+#headerNavSubSection> button{
+    border: none;
+    color: rgb(53, 53, 53);
+    background-color: transparent;
+    font-size: 18px;
+    cursor: pointer;
+    border-radius: 10px;
+
+}
+
+#headerNavSubSection> button:hover{
+    background-color: rgba(137, 43, 226, 0.05);
+}
+
+#pageHeader>.hr2{
+    width: 95%;
+    border: 0.1px solid rgba(0, 0, 0, 0.098);
+}
+
+
+
+#sideSection{
+    /* border: 1px solid black; */
+      box-shadow: 0 0 10px 2px rgba(0, 0, 0, 0.123);
+    grid-row: 2/3;
+    grid-column: 1/2;
+    margin: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 0px;
+    align-items: center;
+    padding: 10px;
+}
+
+#sideSectionTitle{
+    font-weight: bold;
+    font-size: 30px;
+}
+
+#sideSection> #sideSectionComponent{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: left;
+    gap: 10px;
+    padding: 10px;
+    margin: 5px;
+    cursor: pointer;
+}
+
+#sideSection> #sideSectionComponent> .title{
+    color: rgb(18, 154, 208);
+    font-weight: normal ;
+    font-size: 25px;
+}
+
+#sideSection> #sideSectionComponent> .content{
+    font-weight: normal ;
+    font-size: 20px;
+    font-weight: normal;
+}
+
+#sideSection> #sideSectionComponent> .date{
+    font-weight: normal ;
+    font-size: 20px;
+    color: grey;
+    font-weight: normal;
+}
+
+#sideSection> #sideSectionComponent> hr{
+    font-weight: normal ;
+    width: 95%;
+    color: grey;
+    font-weight: normal;
+}
+
+
+#centerSection{
+    /* border: 1px solid black; */
+    padding: 20px;
+    margin: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: left;
+    align-items: center;
+    grid-row: 2/3;
+    grid-column: 2/3;
+    gap: 15px;
+    border-radius: 5px;
+    box-shadow: 0 0 5px 1px rgba(0, 0, 0, 0.123);
+    width: 68%;
+
+    /* height: auto; */
+
+
+}
+
+.centerSectionComponent{
+    display: flex;
+    flex-direction: row;
+    /* border: 1px solid black; */
+    width: 700px;
+    padding: 10px;
+    box-shadow: 0 0 5px 1px rgba(0, 0, 0, 0.123);
+    cursor: pointer;
+}
+
+.centerSectionComponent:hover{
+
+    box-shadow: 0 0 10px 1px rgba(0, 0, 0, 0.123);
+
+}
+
+.centerSectionComponentText>.title{
+    font-size: 20px;
+    padding: 5px;
+    font-weight: 600;
+}
+
+.centerSectionComponentText>.footer>.publisher{
+    font-size: 18px;
+    color: rgb(48, 133, 166);
+    padding: 5px;
+    font-weight: 600;
+}
+
+.centerSectionComponentText>.footer>.time{
+    font-size: 18px;
+    color: grey;
+    padding: 5px;
+}
+.centerSectionComponent> img{
+    width: 150px;
+    height: 100px;
+    border: none;
+    border-radius: 5px;
+}
+
+.centerSectionComponentText{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
